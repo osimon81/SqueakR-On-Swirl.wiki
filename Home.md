@@ -10,7 +10,7 @@ library(swirl)
 swirl::install_course("SqueakR On Swirl")
 ```
 
-#### Manual Installation
+### Manual Installation
 
 1.  Download [this](http://swirlstats.com/scn/SqueakR_On_Swirl.swc)
     file from Swirl, or [this](https://github.com/osimon81/SqueakR-On-Swirl) file from the GitHub repo.
